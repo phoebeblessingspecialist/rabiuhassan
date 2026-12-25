@@ -5,6 +5,11 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Plus, UtensilsCrossed } from 'lucide-react';
+import {
+  DIRECT_AD_LINK,
+  LeaderboardAdBanner,
+  NativeAdBanner,
+} from './components/AdPlacements';
 import { Navbar } from './components/Navbar';
 import { BagItem, DishModal, OrderDrawer } from './components/OrderAndModal';
 import { ReservationForm } from './components/ReservationForm';
@@ -201,6 +206,11 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        {/* Top Leaderboard Ad Slot (below Hero metrics) */}
+        <div className="border-b border-[#E2E3DE] bg-[#F7F7F5]">
+          <LeaderboardAdBanner idSuffix="top" />
+        </div>
 
         {/* 2. Signature Menu Section */}
         <section id="menu" className="mx-auto max-w-7xl px-6 py-16 lg:px-10 lg:py-24 scroll-mt-16">
@@ -436,6 +446,11 @@ export default function App() {
           )}
         </section>
 
+        {/* Mid-Page Native Ad Container */}
+        <div className="border-t border-[#E2E3DE] bg-[#F7F7F5]">
+          <NativeAdBanner />
+        </div>
+
         {/* 3. Our Kitchen & Proof Section */}
         <section id="kitchen" className="border-t border-b border-[#E2E3DE] bg-white scroll-mt-16">
           <div className="mx-auto max-w-7xl px-6 py-16 lg:px-10 lg:py-24">
@@ -536,6 +551,10 @@ export default function App() {
             </div>
           </div>
         </section>
+        {/* Bottom Leaderboard Ad Slot (before Footer) */}
+        <div className="border-t border-[#E2E3DE] bg-[#F7F7F5]">
+          <LeaderboardAdBanner idSuffix="bottom" />
+        </div>
       </main>
 
       {/* Quiet Footer */}
@@ -555,6 +574,14 @@ export default function App() {
             <a href="#kitchen" className="hover:text-[#141514] transition-colors">Our Kitchen</a>
             <a href="#catering" className="hover:text-[#141514] transition-colors">Catering</a>
             <a href="#visit" className="hover:text-[#141514] transition-colors">Visit</a>
+            <a
+              href={DIRECT_AD_LINK}
+              target="_blank"
+              rel="noopener noreferrer sponsored"
+              className="underline underline-offset-4 hover:text-[#141514] transition-colors"
+            >
+              Sponsored Offer
+            </a>
             <span className="tabular-nums">© 2026 Rabiu Hassan</span>
           </div>
         </div>
