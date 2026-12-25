@@ -1,0 +1,6 @@
+{
+  "name": "Rabiu Hassan",
+  "description": "Contemporary West African and Northern Nigerian kitchen offering wood-fired suya, smoky jollof rice, house-ground spice blends, online ordering, and private catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
